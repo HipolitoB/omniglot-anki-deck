@@ -1,4 +1,4 @@
-# Omniglot Useful Phrases — Python Fetcher & Anki Deck Builder
+# Omniglot Useful Phrases — Python Fetcher & Anki Deck Builder.
 
 Zero-dependency Python tool that scrapes **Omniglot Useful Foreign Phrases** tables and native speaker MP3 recordings across **395+ languages** (`https://www.omniglot.com/language/phrases/`) and packages them into **1-click downloadable Anki `.apkg` decks**, `.tsv` imports, and JSON datasets.
 
