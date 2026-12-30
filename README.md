@@ -1,5 +1,7 @@
 # omniglot-anki-deck
 
+[![CI](https://github.com/HipolitoB/omniglot-anki-deck/actions/workflows/ci.yml/badge.svg)](https://github.com/HipolitoB/omniglot-anki-deck/actions/workflows/ci.yml)
+
 ## About
 
 `omniglot-anki-deck` is a zero-dependency Python utility that extracts *Omniglot* Useful Foreign Phrases and native speaker MP3 recordings across 395+ languages and compiles them into multi-subdeck Anki `.apkg` packages.
