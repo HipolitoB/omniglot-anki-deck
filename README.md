@@ -15,7 +15,21 @@
 - **Automated Phrase & Audio Extraction (`omniglot_fetcher.py`):** Fetches multilingual phrase tables and paired MP3 pronunciations.
 - **Stdlib `.apkg` Packager (`apkg_builder.py`):** Builds clean Anki packages without external dependencies.
 
+## Card Preview
+
+![Omniglot Anki Card Preview](assets/card-preview.svg)
+
 ## How to Use
+
+### Fetch Phrases & Build `.apkg`
+
+```bash
+# List all ~395 supported Omniglot language slugs
+python omniglot_fetcher.py --list-languages
+
+# Fetch selected languages with MP3 audio into output/Omniglot_Polyglot_Phrases.apkg
+python omniglot_fetcher.py --languages basque.php greek.php mandarin.php --download-audio --max-audio-per-lang 15
+```
 
 ### Run Smoke Tests
 

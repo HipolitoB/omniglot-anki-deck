@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="Omniglot Anki Card Front and Back Preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#1c222b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="360" rx="16" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <text x="32" y="34" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">OMNIGLOT USEFUL PHRASES · ANKI NOTE PREVIEW</text>
+  <text x="848" y="34" text-anchor="end" fill="#6e7681" font-family="Segoe UI, Arial, sans-serif" font-size="12">Deck: Omniglot Useful Phrases::Basque</text>
+
+  <!-- FRONT CARD -->
+  <rect x="28" y="52" width="388" height="280" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="44" y="68" width="58" height="22" rx="11" fill="#21262d" stroke="#30363d"/>
+  <text x="73" y="83" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">FRONT</text>
+
+  <text x="222" y="132" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.9">OMNIGLOT · BASQUE</text>
+  <text x="222" y="186" text-anchor="middle" fill="#7ee787" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Welcome</text>
+  <text x="222" y="218" text-anchor="middle" fill="#6e7681" font-family="Segoe UI, Arial, sans-serif" font-size="13">Translate &amp; recall the target phrase</text>
+
+  <text x="222" y="294" text-anchor="middle" fill="#6e7681" font-family="Segoe UI, Arial, sans-serif" font-size="12">Show Answer</text>
+  <line x1="172" y1="306" x2="272" y2="306" stroke="#30363d" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Arrow between cards -->
+  <circle cx="440" cy="192" r="16" fill="#21262d" stroke="#30363d"/>
+  <path d="M434 192 H446 M442 187 L447 192 L442 197" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- BACK CARD -->
+  <rect x="464" y="52" width="388" height="280" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="480" y="68" width="54" height="22" rx="11" fill="#1f6feb" fill-opacity="0.2" stroke="#388bfd" stroke-opacity="0.45"/>
+  <text x="507" y="83" text-anchor="middle" fill="#79c0ff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">BACK</text>
+
+  <text x="658" y="108" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.9">OMNIGLOT · BASQUE</text>
+  <text x="658" y="144" text-anchor="middle" fill="#7ee787" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">Welcome</text>
+
+  <!-- Divider -->
+  <line x1="504" y1="168" x2="812" y2="168" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Answer Fields -->
+  <text x="658" y="212" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Ongi etorri</text>
+
+  <!-- Audio Pill -->
+  <rect x="564" y="236" width="188" height="34" rx="17" fill="#1f6feb" fill-opacity="0.16" stroke="#388bfd" stroke-opacity="0.5"/>
+  <circle cx="584" cy="253" r="10" fill="#388bfd"/>
+  <polygon points="581,248 581,258 589,253" fill="#ffffff"/>
+  <text x="604" y="257" fill="#79c0ff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">welcome_eu.mp3</text>
+  <!-- Waveform bars -->
+  <rect x="708" y="249" width="3" height="8" rx="1.5" fill="#79c0ff"/>
+  <rect x="714" y="245" width="3" height="16" rx="1.5" fill="#79c0ff"/>
+  <rect x="720" y="247" width="3" height="12" rx="1.5" fill="#79c0ff"/>
+  <rect x="726" y="243" width="3" height="20" rx="1.5" fill="#79c0ff"/>
+  <rect x="732" y="248" width="3" height="10" rx="1.5" fill="#79c0ff"/>
+
+  <text x="658" y="306" text-anchor="middle" fill="#79c0ff" font-family="Segoe UI, Arial, sans-serif" font-size="12">Omniglot Source</text>
+</svg>
